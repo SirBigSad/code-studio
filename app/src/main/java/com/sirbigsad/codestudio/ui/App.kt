@@ -46,7 +46,9 @@ fun App(s: Studio) {
     }
     BackHandler(enabled = s.stack.isNotEmpty() || (s.tab == Tab.Files && s.folder.isNotEmpty())) { s.back() }
 
-    Box(Modifier.fillMaxSize().background(Palette.bg)) {
+    // Surface sets the default text colour for every screen (without it, plain Text is black).
+    Surface(Modifier.fillMaxSize(), color = Palette.bg, contentColor = Palette.text) {
+    Box(Modifier.fillMaxSize()) {
         when (val top = s.stack.lastOrNull()) {
             is Screen.Editor -> EditorScreen(s, top.path, top.line, top.note)
             is Screen.DiffView -> DiffScreen(s, top.path)
@@ -65,6 +67,7 @@ fun App(s: Studio) {
                 }
             }
         }
+    }
     }
 }
 
