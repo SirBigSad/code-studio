@@ -1,0 +1,17 @@
+# Every library version lives here. Add new libraries under [versions] and [libraries].
+[versions]
+agp = "9.0.1"
+kotlin = "2.3.21"
+composeBom = "2025.12.00"     # Compose 1.10; newer BOMs need compileSdk 37
+activityCompose = "1.11.0"
+lifecycle = "2.10.0"
+
+[libraries]
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

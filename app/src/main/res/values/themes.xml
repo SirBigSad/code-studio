@@ -1,0 +1,7 @@
+<resources>
+    <!-- Compose draws everything; this only colours the window before Compose starts. -->
+    <style name="Theme.Studio" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#16181D</item>
+    </style>
+    <color name="ic_launcher_background">#16181D</color>
+</resources>

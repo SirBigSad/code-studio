@@ -1,0 +1,5 @@
+<resources>
+    <!-- Compose draws the screens; this theme only colours the window while the app starts. -->
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar" />
+    <color name="ic_launcher_background">#1E5EFF</color>
+</resources>
